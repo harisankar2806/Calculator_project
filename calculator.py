@@ -17,7 +17,7 @@ elif choice == 2:
 elif choice == 3:
     print("Result:", a * b)
 
-elif choice == 4:
+elif choice == 7:
     if b != 0:
         print("Result:", a / b)
     else:
